@@ -1,12 +1,12 @@
 pkgbase = mongodb-atlas-cli-bin
 	pkgdesc = MongoDB Atlas CLI
-	pkgver = 1.60.2
+	pkgver = 1.60.3
 	pkgrel = 1
 	url = https://www.mongodb.com/products/tools/atlas-cli
 	arch = x86_64
 	license = Apache-2.0
 	options = !debug
-	source = https://fastdl.mongodb.org/mongocli/mongodb-atlas-cli_1.60.2_linux_x86_64.tar.gz
-	b2sums = d3968710b5f3bc16055c49f3c34f58368eb81d438a49ff7f9d91fdb49a6e1e58c81acaf86d2525b8a037d5b9851e05a5fa13b56c82070084d33f84a78729c50b
+	source = https://fastdl.mongodb.org/mongocli/mongodb-atlas-cli_1.60.3_linux_x86_64.tar.gz
+	b2sums = 1e2b777dfbdea098958cacfbdb970d9b18785a7fd4f7069d673d5ab03be2a57c46dfa0527434ce7480ee0b1c7cc5e1b0a9f06e222775a67b6f7327208252524c
 
 pkgname = mongodb-atlas-cli-bin
